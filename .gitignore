@@ -1,0 +1,39 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+.env/
+venv.bak/
+env.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Chroma Database / local database storage
+chroma_db/
+
+# Data directory (if it contains heavy model/trained files or local assets that shouldn't be on git)
+# data/
+
+# Node.js (brainiac-web)
+brainiac-web/node_modules/
+brainiac-web/dist/
+brainiac-web/dist-ssr/
+brainiac-web/*.local
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Environment Variables
+.env
+.env.local
+.env.*.local
